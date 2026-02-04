@@ -1,55 +1,79 @@
-# 🟦 Projeto — Interface Web do Sistema
+# 🌐 EcoPonto — Interface Web
 
-Este repositório contém o front-end do EcoPonto, desenvolvido em Vite + React + TypeScript + Tailwind CSS + shadcn-ui. Para que o sistema funcione 100%, é necessário que o back-end em Java esteja rodando antes de iniciar o front-end.
+Esta é a interface web do ecossistema EcoPonto, desenvolvida para oferecer uma experiência fluida e intuitiva tanto para doadores quanto para associações de reciclagem.
 
-## 🚀 Tecnologias Utilizadas
+---
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- shadcn-ui
+## 🤖 Nota de Desenvolvimento
 
-## 📦 Pré-requisitos
+> Este front-end foi integralmente desenvolvido utilizando técnicas de **IA / Prompt Engineering**. A estrutura, os componentes e a lógica de estado foram gerados e refinados através de plataformas de geração de código. 
 
-Antes de começar, você precisa ter instalado:
+---
 
-- Node.js e npm
-- Java (para rodar o back-end)
-- Back-end configurado e em execução
+## 🔗 Integração com o Ecossistema
 
-## 🖥️ Como rodar o sistema
+Para o funcionamento pleno desta interface, é indispensável que o serviço de back-end esteja ativo.
 
-### 1️⃣ Inicie o Back-end Java
+👉 **Repositório Back-end:** https://github.com/p6dropaulo/EcoPonto
 
-Certifique-se de que o serviço Java já está rodando antes de subir o front-end.
+---
 
-**Sem o back-end ligado, algumas funcionalidades não irão funcionar.**
+## 🛠️ Stack Tecnológica
 
-### 2️⃣ Clone o repositório
+| Categoria      | Tecnologia                                           |
+|----------------|------------------------------------------------------|
+| Framework      | React com Vite                                       |
+| Linguagem      | TypeScript (Tipagem estática para maior segurança)   |
+| Estilização    | Tailwind CSS                                         |
+| Componentes    | shadcn-ui (Componentes acessíveis e customizáveis)   |
+| Ícones         | Lucide React                                         |
 
-### 3️⃣ Entre no diretório do projeto
+---
 
-### 4️⃣ Instale as dependências
+## ⚙️ Pré-requisitos
 
-### 5️⃣ Rode o ambiente de desenvolvimento
+- **Node.js** (versão 18 ou superior)
+- **npm** ou **yarn**
+- **Back-end EcoPonto** em execução (Porta `9899`)
+
+---
+
+## 🚀 Como Rodar o Sistema
+
+### 1. Preparar o ambiente
+
+Certifique-se de que o **Back-end Java** já está rodando para que as chamadas de API (Login, Cadastro de Itens) funcionem.
+
+### 2. Instalação e Execução
 
 ```bash
+# Clone o repositório
+git clone https://github.com/p6dropaulo/Ecoponto_front.git
+
+# Entre na pasta
+cd Ecoponto_front
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
 npm run dev
 ```
 
-## 🌐 Acesso ao sistema
+O sistema estará disponível em: 👉 `http://localhost:3030`
 
-Depois de rodar o comando acima, o front-end estará disponível em:
+---
 
-```
-http://localhost:3030
-```
+## 🧠 Funcionalidades Implementadas
 
-Caso o Vite use outra porta automaticamente, você pode forçar no `vite.config.ts` adicionando:
+- ✅ **Autenticação JWT**: Fluxo de login e proteção de rotas privadas.
+- ✅ **Dashboard de Doações**: Visualização e cadastro de novos materiais recicláveis.
+- ✅ **Painel de Associações**: Listagem de itens disponíveis para coleta em tempo real.
+- ✅ **Interface Responsiva**: Adaptada para dispositivos móveis e desktop.
 
-```typescript
-server: {
-  port: 3030
-}
-```
+---
+
+## 📚 Documentação Relacionada
+
+- [README do Back-end](https://github.com/p6dropaulo/EcoPonto/blob/main/README.md)
+- [Documentação Técnica (Wiki)](https://github.com/p6dropaulo/EcoPonto/blob/main/.wiki.md)
